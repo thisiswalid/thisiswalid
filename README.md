@@ -44,17 +44,17 @@
 
 ### Open Source Contribution Going:
 
-<table width="100%">
+<table>
 <tbody>
 <tr>
-<td width="50%" valign="top">
+<td valign="top">
 
 <a href="https://github.com/thisiswalid/rrf-exm">
   <img src="assets/card-rrf-exm.svg" width="380" height="154" alt="rrf-exm">
 </a>
 
 </td>
-<td width="50%" valign="top">
+<td valign="top">
 
 <a href="https://github.com/thisiswalid/Challenge2">
   <img src="assets/card-challenge2.svg" width="380" height="154" alt="Challenge2">
@@ -62,15 +62,17 @@
 
 </td>
 </tr>
+
+<br>
 <tr>
-<td width="50%" valign="top">
+<td valign="top">
 
 <a href="https://github.com/thisiswalid/challange1">
   <img src="assets/card-challange1.svg" width="380" height="154" alt="challange1">
 </a>
 
 </td>
-<td width="50%" valign="top">
+<td valign="top">
 
 <a href="https://github.com/thisiswalid/lesson-tailwind">
   <img src="assets/card-lesson-tailwind.svg" width="380" height="154" alt="lesson-tailwind">
@@ -80,3 +82,38 @@
 </tr>
 </tbody>
 </table>
+
+<br>
+
+## About Me
+
+Hi! I'm Walid Hossain, an aspiring AI Automation and Backend Developer from Bangladesh.
+
+I enjoy building practical solutions using Python, automation tools, and modern backend technologies. I'm passionate about learning new technologies and solving real-world problems through code.
+
+### What I Do
+
+- Build AI-powered automation workflows using **n8n**.
+- Develop web scraping solutions using **Python and Playwright**.
+- Build APIs and backend applications using **FastAPI**.
+- Work with REST APIs, PostgreSQL, and database integration.
+- Explore AI Agents and Retrieval-Augmented Generation (RAG).
+- Currently learning React to improve my frontend development skills.
+
+### My Future Goals
+
+My goal is to become a skilled AI Automation and Backend Developer.
+
+I'm focused on:
+
+- Building intelligent AI Agents and automation systems.
+- Exploring Agentic AI and advanced AI workflows.
+- Improving my backend development and system design skills.
+- Building useful SaaS products and real-world applications.
+- Growing as a developer and contributing to meaningful projects.
+
+### My Philosophy
+
+I believe in continuous learning, practical experience, and building things that solve real problems.
+
+**Learn. Build. Improve. Repeat.**
