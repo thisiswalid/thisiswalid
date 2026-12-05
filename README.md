@@ -117,3 +117,16 @@ I'm focused on:
 I believe in continuous learning, practical experience, and building things that solve real problems.
 
 **Learn. Build. Improve. Repeat.**
+
+<br>
+
+<table>
+  <tr>
+    <td>
+      <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=thisiswalid&layout=compact&theme=tokyonight" />
+    </td>
+    <td>
+      <img src="https://github-stats-extended.vercel.app/api?username=thisiswalid&show_icons=true&theme=tokyonight" />
+    </td>
+  </tr>
+</table>
