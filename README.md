@@ -28,7 +28,7 @@
   <img src="tech/css.svg" width="40" alt="CSS">
 </p>
 
-<h3 align="left">Favorite Tools</h3>
+<h3 align="left"">Favorite Tools</h3>
 <p align="left">
   <img src="tech/n8n.svg" width="40" alt="n8n">&nbsp;
   <img src="tech/docker.svg" width="40" alt="Docker">&nbsp;
@@ -39,3 +39,44 @@
   <img src="tech/linux.svg" width="40" alt="Linux">&nbsp;
   <img src="tech/figma.svg" width="40" alt="Figma">
 </p>
+
+<br>
+
+### Open Source Contribution Going:
+
+<table width="100%">
+<tbody>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/thisiswalid/rrf-exm">
+  <img src="assets/card-rrf-exm.svg" width="380" height="154" alt="rrf-exm">
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/thisiswalid/Challenge2">
+  <img src="assets/card-challenge2.svg" width="380" height="154" alt="Challenge2">
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/thisiswalid/challange1">
+  <img src="assets/card-challange1.svg" width="380" height="154" alt="challange1">
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/thisiswalid/lesson-tailwind">
+  <img src="assets/card-lesson-tailwind.svg" width="380" height="154" alt="lesson-tailwind">
+</a>
+
+</td>
+</tr>
+</tbody>
+</table>
